@@ -1,0 +1,164 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "id": "gsd-core",
+      "name": "GSD Core",
+      "version": "1.7.0",
+      "type": "framework",
+      "description": "Git. Ship. Done - A light-weight meta-prompting, context engineering, and spec-driven development system",
+      "repository": "https://github.com/open-gsd/gsd-core",
+      "installation": {
+        "method": "npx",
+        "command": "npx @opengsd/gsd-core@latest",
+        "requirements": ["Node.js"]
+      },
+      "compatibility": {
+        "agents": ["claude-code", "codex", "cursor", "copilot", "opencode", "antigravity", "kimi", "kilo"],
+        "platforms": ["windows", "macos", "linux"]
+      },
+      "triggers": [
+        {
+          "type": "project-type",
+          "pattern": "large-scale|complex|enterprise"
+        }
+      ],
+      "workflows": ["web-development", "api-development", "cli-development"],
+      "tags": ["methodology", "framework", "spec-driven", "context-engineering"]
+    },
+    {
+      "id": "taste-skill",
+      "name": "Taste Skill",
+      "version": "2.5.1",
+      "type": "design-ux",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and browser checks for professional company websites",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "homepage": "https://www.tasteskill.dev",
+      "installation": {
+        "method": "npx",
+        "command": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+        "requirements": ["Node.js 22+", "Chrome/Chromium"]
+      },
+      "compatibility": {
+        "agents": ["claude-code", "codex"],
+        "platforms": ["windows", "macos", "linux"]
+      },
+      "triggers": [
+        {
+          "type": "project-type",
+          "pattern": "web|website|frontend|design"
+        },
+        {
+          "type": "file-pattern",
+          "pattern": "\\.(html|css|jsx|tsx)$"
+        }
+      ],
+      "workflows": ["web-development", "design-system"],
+      "tags": ["design", "ux", "frontend", "web-design", "professional"]
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "version": "latest",
+      "type": "development-methodology",
+      "description": "An agentic skills framework & software development methodology that works with composable skills",
+      "repository": "https://github.com/obra/superpowers",
+      "installation": {
+        "method": "plugin",
+        "command": "/plugin install superpowers@claude-plugins-official",
+        "requirements": ["Claude Code"]
+      },
+      "compatibility": {
+        "agents": ["claude-code", "codex", "cursor"],
+        "platforms": ["windows", "macos", "linux"]
+      },
+      "triggers": [
+        {
+          "type": "project-type",
+          "pattern": ".*"
+        }
+      ],
+      "workflows": ["web-development", "cli-development", "api-development", "mobile-development"],
+      "tags": ["methodology", "framework", "composable", "development"]
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "version": "latest",
+      "type": "optimization",
+      "description": "Compresses tool outputs, logs, files, and RAG chunks before they reach the LLM for token efficiency",
+      "repository": "https://github.com/headroomlabs-ai/headroom",
+      "installation": {
+        "method": "npx",
+        "command": "uv tool install --python 3.13 \"headroom-ai[all]\"",
+        "requirements": ["Python 3.13", "Node.js"]
+      },
+      "compatibility": {
+        "agents": ["claude-code", "codex", "cursor", "copilot", "opencode"],
+        "platforms": ["windows", "macos", "linux"]
+      },
+      "triggers": [
+        {
+          "type": "project-type",
+          "pattern": "large|complex|resource-intensive"
+        }
+      ],
+      "workflows": ["web-development", "api-development", "cli-development", "data-science"],
+      "tags": ["optimization", "compression", "performance", "tokens"]
+    },
+    {
+      "id": "agent-skills",
+      "name": "Production-grade Engineering Skills",
+      "version": "latest",
+      "type": "development-methodology",
+      "description": "Production-grade engineering skills for AI coding agents with workflows for define, plan, build, verify, review, ship",
+      "repository": "https://github.com/addyosmani/agent-skills",
+      "installation": {
+        "method": "npx",
+        "command": "npx skills add addyosmani/agent-skills",
+        "requirements": ["Node.js"]
+      },
+      "compatibility": {
+        "agents": ["claude-code", "codex", "cursor", "copilot"],
+        "platforms": ["windows", "macos", "linux"]
+      },
+      "triggers": [
+        {
+          "type": "project-type",
+          "pattern": "production|enterprise|professional"
+        }
+      ],
+      "workflows": ["web-development", "api-development", "cli-development", "testing-pipeline", "deployment"],
+      "tags": ["production", "engineering", "workflow", "best-practices"]
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing",
+      "version": "latest",
+      "type": "testing",
+      "description": "Testing skills for web applications",
+      "repository": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "installation": {
+        "method": "git",
+        "command": "git clone https://github.com/anthropics/skills",
+        "requirements": ["Git"]
+      },
+      "compatibility": {
+        "agents": ["claude-code", "codex"],
+        "platforms": ["windows", "macos", "linux"]
+      },
+      "triggers": [
+        {
+          "type": "project-type",
+          "pattern": "web|website|frontend"
+        },
+        {
+          "type": "file-pattern",
+          "pattern": "\\.(test|spec)\\.(js|ts|jsx|tsx)$"
+        }
+      ],
+      "workflows": ["testing-pipeline", "web-development"],
+      "tags": ["testing", "web", "frontend", "quality"]
+    }
+  ]
+}
